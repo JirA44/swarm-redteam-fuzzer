@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+
+# Resultats de fuzzing (volumineux, regenerables)
+results/*.json
+results/*.md
+
+# Windows & IDE
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/

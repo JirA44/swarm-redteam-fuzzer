@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "swarm-redteam-fuzzer"
+version = "0.1.0"
+description = "Red-team fuzzing des variantes adverses pour swarm_defense (usage defensif)"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+include = ["swarm_redteam*"]
+
+[tool.pytest.ini_options]
+markers = ["slow: tests longs (calibration du detecteur)"]
